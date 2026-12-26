@@ -7,10 +7,14 @@ View your Mac from an iPhone or iPad. Choose direct touch or slide a finger acro
 ## Connect your devices
 
 1. Open DeskPair on your Mac and on your iPhone or iPad. Use macOS 26 and iOS or iPadOS 26 or later. Connect both devices to the same private Wi-Fi network and allow Local Network access.
-2. On the Mac choose **Create pairing code**. On the other device choose **Pair with a Mac**. Scan the code in DeskPair or paste the invitation. It expires after two minutes.
+2. On the Mac choose **Create pairing code**. On the other device choose **Pair with a Mac** or tap **+** in **My Macs**. Scan the code in DeskPair or paste the invitation. It expires after two minutes.
 3. Check the confirmation codes in person. Choose **Pair device** on the Mac only if they match.
 4. Choose **Start sharing** on your Mac. Allow screen recording in System Settings. Enable keyboard and mouse control only if you want your other device to act as you on the Mac. You may need to reopen DeskPair after changing permissions.
-5. Keep the Mac awake, unlocked and signed in. Connect from the other device and confirm your identity. Choose **Try the controls** for offline practice.
+5. Keep the Mac awake, unlocked and signed in. Tap the Mac in **My Macs** and confirm your identity. Choose **Try the controls** for offline practice.
+
+## My Macs
+
+Each iPhone or iPad can remember multiple Macs. A Mac pairs with one mobile device at a time. Tap a Mac to connect or use its info button to rename it, choose Wi-Fi or Tailscale, or forget it. The pairing ID distinguishes computers with the same name. You can match this ID on the Mac. Changing one Mac’s settings leaves the others alone.
 
 ## Using DeskPair
 
