@@ -39,6 +39,15 @@ If you use an older build, create the pairing code and start sharing manually. W
 
 ## Using DeskPair
 
+### Hardware and sound on build 10 and later
+
+- In Settings, leave **Hardware mode** on Auto to use a connected keyboard, mouse or trackpad. Choose On if detection misses an accessory. Choose Off for the touch layout. Use the handle at the top to bring the toolbar back. Some shortcuts and gestures stay with iOS or iPadOS. On iPhone, [AssistiveTouch](https://support.apple.com/111775) can provide pointer control.
+- To hear your Mac, disconnect the viewer, enable **Allow Mac system audio** under **Additional access** on the Mac and reconnect. In **Session controls**, turn on **Listen to Mac audio**. Other apps and alerts can be heard too. The microphone stays off. Audio uses up to 96 KB/s plus network overhead. After leaving the app, enable listening again if needed.
+- **Session controls** shows the session duration, frame updates, round-trip time and data usage. The overlay is optional. A still desktop can show zero updates per second. Byte counts cover DeskPair messages and may differ from your provider’s totals.
+- You can switch pointer and keyboard haptics on or off separately. Vibration depends on your device and system settings.
+
+### Touch controls and sharing
+
 - **Direct touch** lets you tap where you want to click.
 - **Trackpad** lets you move the pointer by sliding anywhere over the picture. Tap to click where the pointer is. Hold and slide to drag. Switch modes with the hand or pointer button.
 - Pinch to zoom. Slide two fingers to pan when zoomed in or scroll when fitted. Tap with two fingers to right-click.
