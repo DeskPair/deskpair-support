@@ -39,6 +39,10 @@ If you use an older build, create the pairing code and start sharing manually. W
 
 ## Using DeskPair
 
+### Video on build 11 and later
+
+Hardware HEVC is on by default in build 11. Choose **Video** on the viewer’s home screen or in the Mac window to turn it off for the next connection. Both devices must have it enabled. During sustained movement, compatible devices can use hardware video compression to reduce data use. In **Session controls**, check **Video codec** to see whether the most recent picture used HEVC or JPEG. A still picture returns to JPEG for fine text. If video playback looks blurry or delayed, disable HEVC and reconnect. Older builds keep using JPEG.
+
 ### Hardware and sound on build 10 and later
 
 - In Settings, leave **Hardware mode** on Auto to use a connected keyboard, mouse or trackpad. Choose On if detection misses an accessory. Choose Off for the touch layout. Use the handle at the top to bring the toolbar back. Some shortcuts and gestures stay with iOS or iPadOS. On iPhone, [AssistiveTouch](https://support.apple.com/111775) can provide pointer control.
